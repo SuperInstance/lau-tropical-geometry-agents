@@ -6,6 +6,11 @@ description = "Tropical geometry for agents — where + becomes max and × becom
 license = "MIT"
 repository = "https://github.com/SuperInstance/lau-tropical-geometry-agents"
 
+homepage = "https://github.com/SuperInstance/lau-tropical-geometry-agents"
+documentation = "https://docs.rs/lau-tropical-geometry-agents"
+readme = "README.md"
+keywords = ["lau", "tropical", "geometry", "agents", "mathematics"]
+categories = ["mathematics", "science"]
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 nalgebra = "0.33"
